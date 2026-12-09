@@ -1,6 +1,22 @@
-GEX-Werte berechnet am 2026-12-08 (US-Börsenschluss), gültig für 2026-12-09
+GEX-Werte berechnet am 2026-12-09 (US-Börsenschluss), gültig für 2026-12-10
 
-=== SPY  (Kurs 721.14) ===
+=== SPY  (Kurs 724.36) ===
+Strikes (kommagetrennt):
+
+
+GEX je Strike (Mio $ pro 1% Move):
+
+
+Call Wall:       0
+Put Wall:        0
+Gamma Flip:      724.36
+Call Wall 0DTE:  0
+Put Wall 0DTE:   0
+Gamma Flip 0DTE: 724.36
+(0DTE = Verfall am nan)
+Net GEX:         0.00 Mrd $
+
+=== QQQ  (Kurs 649.73) ===
 Strikes (kommagetrennt):
 
 
@@ -14,20 +30,4 @@ Call Wall 0DTE:  0
 Put Wall 0DTE:   0
 Gamma Flip 0DTE: 0
 (0DTE = Verfall am 2026-12-31)
-Net GEX:         0.00 Mrd $
-
-=== QQQ  (Kurs 644.16) ===
-Strikes (kommagetrennt):
-
-
-GEX je Strike (Mio $ pro 1% Move):
-
-
-Call Wall:       0
-Put Wall:        0
-Gamma Flip:      644.16
-Call Wall 0DTE:  0
-Put Wall 0DTE:   0
-Gamma Flip 0DTE: 644.16
-(0DTE = Verfall am nan)
-Net GEX:         0.00 Mrd $
+Net GEX:         -0.00 Mrd $
